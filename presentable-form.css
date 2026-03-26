@@ -1,0 +1,540 @@
+@import url(https://fonts.googleapis.com/css?family=Aboreto:regular);
+@import url(animate.min.css);
+@import url(https://fonts.googleapis.com/css?family=Cormorant+Garamond:300,300italic,regular,italic,500,500italic,600,600italic,700,700italic);
+@import url(https://fonts.googleapis.com/css?family=Azeret+Mono:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+body {
+    height: auto;
+    width: auto;
+    margin: 0;
+    background-color: black;
+    color: black;
+    font-family: sans-serif;
+    z-index: -1;
+    overflow-x: hidden;
+}
+::-webkit-scrollbar {
+    width: 2px;
+    height: auto;
+}
+::-webkit-scrollbar-track {
+    background-color: dimgray;
+}
+::-webkit-scrollbar-thumb {
+    background-color: lightsteelblue;
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: lightslategray;
+}
+.site-header {
+    position: fixed;
+    background-color: black;
+    width: 100vw;
+    height: 16.9vh;
+    top: 0;
+    z-index: 1;
+} 
+.logo {
+    position: fixed;
+    height: 23vh;
+    top: -1.4%;
+    left: 4%;
+}
+nav ul {
+    position: relative;
+    left: 18vw;
+    top: 5vh;
+}
+ul li {
+    list-style: none;
+    display: inline-block;
+}
+ul li a {
+    text-decoration: none;
+    color: azure;
+    font-size: -1vw;
+    font-weight: bolder;
+    padding: 25px;
+    font-family: 'Aboreto';
+    font-weight: bolder;
+}
+li.employees ul {
+    position: absolute;
+    display: none;
+    background-color: black;
+    padding: 45px 10px 0;
+    left: 31.5%;
+    top: 153%;
+}
+li.employees ul li a {
+    display: flex;
+    height: auto;
+    font-size: 15px;
+    padding: 10px 0;
+}
+li.employees:hover ul {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn;
+    animation-duration: 1s;
+}
+li.aboutus ul {
+    position: absolute;
+    display: none;
+    background-color: black;
+    padding: 45px 10px 0;
+    left: 45%;
+    top: 155%;
+}
+li.aboutus ul li a {
+    display: flex;
+    height: auto;
+    font-size: 15px;
+    padding: 10px;
+    padding-right: 40px;
+}
+li.aboutus:hover ul {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn;
+    animation-duration: 1s;
+}
+nav ul li a:hover{
+    color: deeppink;
+}
+.SearchBar input{
+    height: 6.2vh;
+    width: 20vw;
+    position: fixed;
+    float: right;
+    right: 2vw;
+    top: 5.2vh;
+    border-radius: 25px;
+    font-family: 'Azeret Mono';
+    font-size: medium;
+    font-weight: bold;
+    text-align: center;
+}
+button[type="submit"] {
+    position: fixed;
+    background-color: #474973;
+    color: #fff;
+    top: 5.9vh;
+    left: 78.2vw;
+    height: 5vh;
+    width: 2.6vw;
+    border: none;
+    border-radius: 50px;
+}
+.loader{
+    position: fixed;
+    height: 100vh;
+    width: 100%;
+    margin-top: -30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+    transition: all 0.5s;
+    z-index: 2;
+}
+.loader .ring{
+    height: 100px;
+    width: 100px;
+    left: 1.5vw;
+    border: 5px solid darkcyan;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.loader .ring:after{
+    position: absolute;
+    content: "";
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    border: 5px solid white;
+    border-top-color: transparent;
+    animation: rotate 1.5s linear infinite;
+}
+@keyframes rotate {
+    100%{
+      transform: rotate(360deg);
+    }
+}
+.home-container {
+    position: relative;
+}
+.first-box {
+    width: 31.25vw;
+    height: 50.6vh;
+    margin-top: 31vh;
+    margin-left: 5vw;
+    position: static;
+    border-radius: 30px;
+    background: url(adam.jpg);
+    background-position: -185px -1px;
+    background-size: auto 535px;
+    filter: contrast(0.8);
+    transition: transform 0.3s ease-out;
+}
+.YOUTUBE {
+    position: relative;
+    font-size: 6.4vw;
+    color: black;
+    left: 12.6vw;
+    top: 17.5vh;
+    transition: color 0.6s ease-in-out;
+}
+.first-box:hover, .second-box:hover{
+    transform: scale(1.1) !important;
+    box-shadow: 0px 0px 10px 5px dimgray;
+}
+.YOUTUBE:hover, .YT2:hover {
+    color: #da0000;
+}
+.linkdes {
+    border: none;
+    border-radius: 5px;
+    background: dimgray;
+    width: 50vw;
+    height: 50vh;
+    position: static;
+    margin-top: -53vh;
+    margin-left: 45vw;
+    font-family:'Cormorant Garamond';
+    color: #fff;
+    transition: background-color 0.5s ease-in-out;
+    border-left: 10px solid darkcyan;
+}
+.linkdes h1 {
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: bolder;
+    padding: 25px 60px;
+}
+.linkdes hr {
+    width: 40vw;
+}
+.linkdes p {
+    font-size: 1.6vw;
+    padding: 20px 80px ;
+    text-align: justify;
+}
+
+.linkdes:hover, .linkcap:hover {
+    background: gray;
+}
+.second-box{
+    width: 31.25vw;
+    height: 50.6vh;
+    margin-top: 26vh;
+    margin-left: 64vw;
+    position: static;
+    border-radius: 30px;
+    background-color: #da0000;
+    background: url(rartists.jpg);
+    background-position: center;
+    background-size: cover;
+    filter: contrast(0.8);
+    transition: transform 0.3s ease-out;
+}
+.YT2 {
+    position: relative;
+    font-size: 6.4vw;
+    color: black;
+    left: 12.6vw;
+    top: 17.5vh;
+    transition: color 0.6s ease-in-out;
+}
+.linkcap {
+    border: none;
+    border-radius: 5px;
+    background: dimgray;
+    width: 50vw;
+    height: 50vh;
+    position: static;
+    margin-top: -53vh;
+    margin-left: 5vw;
+    font-family:'Cormorant Garamond';
+    color: #fff;
+    transition: background-color 0.5s ease-in-out;
+    border-right: 10px solid darkcyan;
+}
+.linkcap h1 {
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: bolder;
+    padding: 25px 60px;
+}
+.linkcap hr {
+    width: 39.5vw;
+}
+.linkcap p {
+    font-size: 1.5vw;
+    padding: 20px 80px ;
+    text-align: justify;
+} 
+.otherlinks {
+    width: 25vw;
+    height: 8.9vh;
+    background-color: darkcyan;
+    position: static;
+    margin-left: 37vw;
+    margin-top: 23vh;
+    border-radius: 20px;
+    border: 2px solid white;
+}
+.otherlinks h1 {
+    text-align: center;
+    font-family: 'Aboreto';
+    color: white;
+}
+.circularhyperlink {
+    width: 18.75vw;
+    height: 32.3vh;
+    background-color: darkcyan;
+    position: relative;
+    top: 16vh;
+    left: -28vw;
+    border-radius: 10px;
+    border: 2px solid white;
+    transition: transform 0.3s ease-out;
+}
+.link-source1 {
+    position: relative;
+    top: 42%;
+    left: 42%;
+    font-size: 45px;
+    color: rgb(255, 255, 255);
+}
+
+.circularhyperlink2 {
+    width: 18.75vw;
+    height: 32.3vh;
+    background-color: darkcyan;
+    position: relative;
+    top: -17.2vh;
+    left: 3.5vw;
+    justify-content: center;
+    border-radius: 10px;
+    border: 2px solid white;
+    transition: transform 0.3s ease-out;
+}
+.link-source2 {
+    position: relative;
+    top: 42%;
+    left: 44%;
+    font-size: 45px;
+    color: white;
+}
+
+.circularhyperlink3 {
+    width: 18.75vw;
+    height: 32.3vh;
+    background-color: darkcyan;
+    position: relative;
+    justify-content: center;
+    top: -50vh;
+    left: 35vw;
+    border-radius: 10px;
+    border: 2px solid white;
+    transition: transform 0.3s ease-out;
+}
+.link-source3 {
+    position: relative;
+    top: 42%;
+    left: 44%;
+    font-size: 45px;
+    color: white;
+}
+.circularhyperlink:hover,.circularhyperlink2:hover,.circularhyperlink3:hover{
+    transform: scale(1.1) !important;
+    box-shadow: 0px 0px 10px 5px dimgray;
+}
+.circularhyperlink:hover{
+    background: url(circle.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.circularhyperlink2:hover{
+    background: url(circle2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.circularhyperlink3:hover{
+    background: url(monalisa.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.link-source1:hover,.link-source2:hover,.link-source3:hover {
+    color: deeppink;
+}
+.artchive {
+    width: 43.75vw;
+    height: 69vh;
+    background-color: darkcyan;
+    background: url(circle.jpg);
+    background-position: center;
+    background-size: cover;
+    position: static;
+    margin-left: 10vw;
+    margin-top: 82vh;
+    border-radius: 10px;
+}
+.artchive h1 {
+    text-align: center;
+    margin-top: 36vh;
+    color: black;
+    font-weight: bolder;
+    background-color: azure;
+    position: relative;
+    font-family: 'Aboreto';
+    width: 26.5vw;
+    top: 33vh;
+    left: 8.6vw;
+}
+.videos {
+    position: static;
+    justify-content: center;
+    margin-top: -68.8vh;
+    margin-left: 54.5vw;
+    width: 31.25vw;
+    height: 22.1vh;
+    background-color:darkcyan;
+    font-family: 'Aboreto';
+    transition: transform 10s ease-in-out;
+}
+.videos a {
+    position: relative;
+    top: 40%;
+    left: 36%;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.pictures{
+    position: static;
+    justify-content: center;
+    margin-top: 1vh;
+    margin-left: 54.5vw;
+    width: 31.25vw;
+    height: 22.1vh;
+    background-color: lightgray;
+    font-family: 'Aboreto';
+    transition: transform 0.5s ease-in-out;
+}
+.pictures a {
+    position: relative;
+    top: 40%;
+    left: 31%;
+    text-align: center;
+    text-decoration: none;
+    color: darkcyan;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.songs {
+    position: static;
+    justify-content: center;
+    margin-top: 1vh;
+    margin-left: 54.5vw;
+    width: 31.25vw;
+    height: 22.1vh;
+    background-color: dimgray;
+    font-family: 'Aboreto';
+    transition: transform 0.5s ease-in-out;
+}
+.songs a {
+    position: relative;
+    top: 40%;
+    left: 37%;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.videos:hover, .pictures:hover, .songs:hover{
+    transform: scale(1.1) !important;
+}
+.videos a:hover, .pictures a:hover, .songs a:hover {
+    color: black; 
+}
+.site-footer {
+    position: absolute;
+    bottom: -300%;
+    left: 0;
+    right: 0;
+    height: 170px;
+    background-color: dimgrey;
+    color: #000000;
+    text-align: center;
+    padding: 17px 0;
+}
+.logo-footer{
+    position: relative;
+    left: -30%;
+    top: 2%;
+    height: 180px;
+}
+.site-footer hr{
+    position: relative;
+    margin: 0;
+    top: -12%;
+    height: 0;
+    width: auto;
+}
+.site-footer p{
+    position: relative;
+    left: 40%;
+    top: -16%;
+    height: 0;
+    width: 320px;
+    color: white;
+    font-family: 'Aboreto';
+    font-size: small;
+    font-weight: bolder;
+}
+.fb {
+    position: absolute;
+    top: 33%;
+    left: 35%;
+    color: #fff;
+    font-size: 50px;
+}
+.twitter {
+    position: absolute;
+    top: 33%;
+    left: 45%;
+    color: #fff;
+    font-size: 50px;
+}
+.ig {
+    position: absolute;
+    top: 33%;
+    left: 55%;
+    color: #fff;
+    font-size: 50px;
+}
+.pinterest {
+    position: absolute;
+    top: 33%;
+    left: 65%;
+    color: #fff;
+    font-size: 50px;
+}
+.returnlogin {
+    position: absolute;
+    top: 33%;
+    left: 75%;
+    color: #fff;
+    font-size: 50px;
+}
+footer a:hover {
+    color: #000000;
+}

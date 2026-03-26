@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prometheus - Payroll System</title>
+<link rel="shortcut icon" type="image/png" href="titleicon.jpg">
+<link rel="stylesheet" type="text/css" href="payrollsystem.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="payroll-system.js" defer></script>
+<script defer src="search.js"></script>
+</head>
+<body>
+     <header class="site-header">
+         <img src="Promlog.png" alt="Promlog Logo" class="logo">
+           <nav>
+            <ul>
+                <li><a href="PROMETHEUS.html"><i class="fa-solid fa-house-chimney-window"></i>&nbsp&nbspH&nbspO&nbspM&nbspE</a></li>
+                <li><a href="PROMETHEUS - SERVICES OFFERED.html"><i class="fa-solid fa-handshake"></i>&nbsp&nbspS&nbspE&nbspR&nbspV&nbspI&nbspC&nbspE&nbspS&nbsp&nbsp&nbspO&nbspF&nbspF&nbspE&nbspR&nbspE&nbspD</a></li>
+                <li class="employees"><a href="#"><i class="fa-sharp fa-solid fa-users"></i>&nbsp&nbspE&nbspM&nbspP&nbspL&nbspO&nbspY&nbspE&nbspE&nbspS&nbsp&nbsp<i class="fa-solid fa-caret-down"></i></a>
+                    <ul>
+                        <li><a href="PROMETHEUS - EMPLOYEES.html">LIST OF EMPLOYEES</a></li>
+                        <li><a href="PROMETHEUS - ORGANIZATONAL CHART.html">ORGANIZATIONAL CHART</a></li>
+                        <li><a href="PROMETHEUS - PAYROLL SYSTEM.html">PAYROLL SYSTEM</a></li>
+                    </ul>
+                </li>
+                <li class="aboutus"><a href="#"><i class="fa-solid fa-lightbulb"></i>&nbsp&nbspA&nbspB&nbspO&nbspU&nbspT&nbsp&nbspU&nbspS&nbsp&nbsp<i class="fa-solid fa-caret-down"></i></a>
+                    <ul>
+                        <li><a href="PROMETHEUS - MISSION VISION.html">MISSION & VISION</a></li>
+                        <li><a href="PROMETHEUS - HISTORY.html">HISTORY</a></li>
+                        <li><a href="PROMETHEUS - CONTACT.html">CONTACT</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="SearchBar">
+                <form class="SearchBar" onsubmit="return openPage()">
+                    <input type="search" id="search" name="search" placeholder="Search">
+                    <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>                
+               </div>
+           </nav> 
+        </header>
+<div class="payrolldiv">
+    <h1 data-aos="slide-right" data-aos-duration="1000">P&nbsp&nbspA&nbsp&nbspY&nbsp&nbspR&nbsp&nbspO&nbsp&nbspL&nbsp&nbspL&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspS&nbsp&nbspY&nbsp&nbspS&nbsp&nbspT&nbsp&nbspE&nbsp&nbspM&nbsp&nbsp</h1>
+    <div class="pfp" data-aos="fade-right" data-aos-duration="1000"><img src="UserIcon1.jpg"></div>
+    <form id="payrollForm" data-aos="fade-left" data-aos-duration="1000">
+        <label for="employeeName">Employee Name:</label>
+            <input type="text" id="employeeName" name="employeeName" required><br>
+              <label for="dailyRate">Daily Rate:</label>
+              <input type="number" id="dailyRate" name="dailyRate" required><br>
+              <label for="workingDays">Workdays</label>
+              <input type="number" id="workingDays" name="workingDays" required><br>
+              <input type="button" value="Calculate" onclick="calculatePayroll()"><br><br>
+                <table id="payrollTable">
+                    <thead>
+                    <tr>
+                    <th>Employee Name</th>
+                    <th>Daily Rate</th>
+                    <th>Workdays</th>
+                    <th>Gross Pay</th>
+                    <th>Pag-IBIG</th>
+                    <th>PhilHealth</th>
+                    <th>SSS</th>
+                    <th>Net Pay</th>
+                  </tr>
+                    </thead>
+                     <tbody>
+                     </tbody>
+                </table>
+                <div class="print">
+            <input type="button" value="Print" onclick="printPayroll()"></div>
+    </form>
+</div>
+        
+<footer class="site-footer">
+    <img src="Promlog.png" alt="Promlog Logo" class="logo-footer">
+    <hr>
+    <p>© 2023 Prometheus by BSIT - 1D Group 2 - A</p>
+    <a href="https://www.facebook.com/" class="fb" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+    <a href="https://twitter.com/" class="twitter" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-twitter"></i></a>
+    <a href="https://www.instagram.com/" class="ig" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.pinterest.ph/" class="pinterest" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-pinterest"></i></a>
+    <a href="index.html" class="returnlogin" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-right-to-bracket"></i></a>
+</footer>
+<script>
+    AOS.init();
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+GROUP 2 - A (Prometheus)
+
+MEMBERS:
+
+LEONCIO, JOHN CHRISTIAN
+ASUNCION, CAMIEL
+MARCELO, CRISAMUEL
+_______________________________________
+                                      
+[LOG IN PAGE]
+USERNAME: admin
+PASSWORD: admin
+_______________________________________
+
+[SEARCHBAR KEYWORDS]
+
+- Videos
+- Pictures
+- Songs
+- Payroll
+- Employees
+- Organizational Chart
+- Vision
+- Mission
+- History
+- Contact
+_______________________________________
+
+[LOG OUT]
+
+To return to the login page, look 
+for the logout icon at the bottom 
+or footer of each page, and click 
+on it. The logout icon is located 
+next to the Pinterest icon.
+_______________________________________

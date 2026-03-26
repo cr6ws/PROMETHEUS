@@ -1,0 +1,325 @@
+@import url(https://fonts.googleapis.com/css?family=Aboreto:regular);
+@import url(animate.min.css);
+@import url(https://fonts.googleapis.com/css?family=Cormorant+Garamond:300,300italic,regular,italic,500,500italic,600,600italic,700,700italic);
+@import url(https://fonts.googleapis.com/css?family=Azeret+Mono:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+body {
+    height: auto;
+    width: auto;
+    margin: 0;
+    background-color:black;
+    color: black;
+    font-family: sans-serif;
+    z-index: -1;
+    overflow-x: hidden;
+}
+::-webkit-scrollbar {
+    width: 2px;
+    height: auto;
+}
+::-webkit-scrollbar-track {
+    background-color: dimgray;
+}
+::-webkit-scrollbar-thumb {
+    background-color: lightsteelblue;
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: lightslategray;
+}
+.site-header {
+    position: fixed;
+    background-color: black;
+    width: 100vw;
+    height: 16.9vh;
+    top: 0;
+    z-index: 1;
+} 
+.logo {
+    position: fixed;
+    height: 23vh;
+    top: -1.4%;
+    left: 4%;
+}
+nav ul {
+    position: relative;
+    left: 18vw;
+    top: 5vh;
+}
+ul li {
+    list-style: none;
+    display: inline-block;
+}
+ul li a {
+    text-decoration: none;
+    color: azure;
+    font-size: -1vw;
+    font-weight: bolder;
+    padding: 25px;
+    font-family: 'Aboreto';
+    font-weight: bolder;
+}
+li.employees ul {
+    position: absolute;
+    display: none;
+    background-color: black;
+    padding: 45px 10px 0;
+    left: 31.5%;
+    top: 153%;
+}
+li.employees ul li a {
+    display: flex;
+    height: auto;
+    font-size: 15px;
+    padding: 10px 0;
+}
+li.employees:hover ul {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn;
+    animation-duration: 1s;
+}
+li.aboutus ul {
+    position: absolute;
+    display: none;
+    background-color: black;
+    padding: 45px 10px 0;
+    left: 45%;
+    top: 155%;
+}
+li.aboutus ul li a {
+    display: flex;
+    height: auto;
+    font-size: 15px;
+    padding: 10px;
+    padding-right: 40px;
+}
+li.aboutus:hover ul {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn;
+    animation-duration: 1s;
+}
+nav ul li a:hover{
+    color: deeppink;
+}
+.SearchBar input{
+    height: 6.2vh;
+    width: 20vw;
+    position: fixed;
+    float: right;
+    right: 2vw;
+    top: 5.2vh;
+    border-radius: 25px;
+    font-family: 'Azeret Mono';
+    font-size: medium;
+    font-weight: bold;
+    text-align: center;
+}
+button[type="submit"] {
+    position: fixed;
+    background-color: #474973;
+    color: #fff;
+    top: 5.9vh;
+    left: 78.2vw;
+    height: 5vh;
+    width: 2.6vw;
+    border: none;
+    border-radius: 50px;
+}
+.servicescontainer {
+    position: relative;
+}
+.first-offer{
+    position: static;
+}
+.first-offer h1{
+    color: #fff;
+    font-family: 'Cormorant Garamond';
+    border-left: 15px solid darkcyan;
+    width: 25vw;
+    padding: 40px;
+    background-color: black;
+    text-align: center;
+    margin-top: 55vh;
+    margin-left: 20vw;
+    position: relative;
+    transition: background-color 1s ease-in-out;
+    transition: color 0.5 ease-in-out; 
+    z-index: 1;
+}
+.first-offer h1:hover {
+    background-color: white;
+    color: #000000;
+}
+.coverart1 img {
+    margin-left: 12vw;
+    margin-top: -36vh;
+    width: 46vw;
+    height: 55vh;
+    border: 2px solid white;
+}
+.uppercover1 img {
+    left: 7vw;
+    top: -65vh;
+    width: 30vw;
+    height: 35vh;
+    position: relative;
+    border: 2px solid white;
+    box-shadow: 3px 3px 15px 20px black;
+}
+.bottomcover1 img {
+    left: 30vw;
+    top: -65vh;
+    width: 31vw;
+    height: 35vh;
+    position: relative;
+    border: 2px solid white;
+    box-shadow: 3px 3px 15px 20px black;
+}
+.photographycontainer {
+    position: static;
+    margin-left: -4vw;
+}
+.photographycontainer h1 {
+    color: #fff;
+    font-family: 'Cormorant Garamond';
+    border-left: 15px solid darkcyan;
+    width: 25vw;
+    padding: 40px;
+    background-color: black;
+    text-align: center;
+    margin-top: -10vh;
+    margin-left: 60vw;
+    position: relative;
+    transition: background-color 1s ease-in-out;
+    transition: color 0.5 ease-in-out; 
+    z-index: 1;
+}
+.coverart2 img {
+    margin-left: 50vw;
+    margin-top: -36vh;
+    width: 46vw;
+    height: 55vh;
+    border: 2px solid white;
+}
+.uppercover2 img {
+    left: -4vw;
+    top: -30vh;
+    width: 30vw;
+    height: 35vh;
+    border: 2px solid white;
+    position: relative;
+    box-shadow: 3px 3px 15px 20px black;
+}
+.bottomcover2 img {
+    left: 20vw;
+    top: 5vh;
+    width: 30vw;
+    height: 35vh;
+    border: 2px solid white;
+    position: relative;
+    box-shadow: 3px 3px 15px 20px black;
+}
+.colorwheel {
+    position: static;
+}
+.colorwheel h1 {
+    color: #fff;
+    font-family: 'Cormorant Garamond';
+    border-left: 15px solid darkcyan;
+    width: 25vw;
+    padding: 15px;
+    background-color: black;
+    text-align: center;
+    margin-top: 57vh;
+    margin-left: 20vw;
+    transition: background-color 1s ease-in-out;
+    transition: color 0.5 ease-in-out;
+    position: absolute;
+    z-index: 1;
+}
+.wheel {
+    width: 45vw;
+    height: 70vh;
+    object-fit: cover;
+    filter:contrast(0.7);
+    border-radius: 25px;
+    margin-left: 11%;
+    margin-top: 50vh;
+}
+.colorwheel h1:hover {
+    background-color: white;
+    color: #000000;
+}
+.site-footer {
+    position: absolute;
+    bottom: -25%;
+    left: 0;    
+    right: 0;
+    height: 200px;
+    background-color: dimgray;
+    color: #000000;
+    text-align: center;
+}
+.logo-footer{
+    position: relative;
+    left: -30%;
+    top: 8%;
+    height: 180px;
+}
+.site-footer hr{
+    position: relative;
+    margin: 0;
+    top: -6%;
+    height: 0;
+    width: auto;
+}
+.site-footer p{
+    position: relative;
+    left: 40%;
+    top: -10%;
+    height: 0;
+    width: 301px;
+    color: white;
+    font-family: 'Aboreto';
+    font-size: small;
+    font-weight: bolder;
+}
+.fb {
+    position: absolute;
+    top: 33%;
+    left: 35%;
+    color: #fff;
+    font-size: 50px;
+}
+.twitter {
+    position: absolute;
+    top: 33%;
+    left: 45%;
+    color: #fff;
+    font-size: 50px;
+}
+.ig {
+    position: absolute;
+    top: 33%;
+    left: 55%;
+    color: #fff;
+    font-size: 50px;
+}
+.pinterest {
+    position: absolute;
+    top: 33%;
+    left: 65%;
+    color: #fff;
+    font-size: 50px;
+}
+.returnlogin {
+    position: absolute;
+    top: 33%;
+    left: 75%;
+    color: #fff;
+    font-size: 50px;
+}
+footer a:hover {
+    color: #000000;
+}
